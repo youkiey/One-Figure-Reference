@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paper Route Map</title>
+  <style>
+    :root { --ink:#1d2939; --muted:#52606d; --paper:#f7f8fa; --line:#d9e0e7; --coral:#e76f51; --teal:#2a9d8f; --gold:#e9c46a; --blue:#457b9d; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:"Segoe UI","Microsoft YaHei",sans-serif; letter-spacing:0; }
+    main { max-width:1480px; margin:0 auto; padding:34px 40px 42px; }
+    h1 { margin:0; font-size:30px; line-height:1.25; }
+    .thesis { margin:10px 0 26px; color:var(--muted); font-size:16px; line-height:1.55; }
+    .flow { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin-bottom:18px; }
+    .flow-step { min-height:88px; padding:16px; border-left:5px solid var(--teal); background:#fff; box-shadow:0 1px 2px #15223812; }
+    .flow-step:nth-child(1) { border-color:var(--coral); } .flow-step:nth-child(3) { border-color:var(--gold); } .flow-step:nth-child(4) { border-color:var(--blue); }
+    .flow-step span { display:block; color:var(--muted); font-size:12px; margin-bottom:5px; } .flow-step strong { font-size:15px; line-height:1.35; }
+    .evidence { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:12px; }
+    .module { min-height:222px; padding:17px; background:#fff; border-top:5px solid var(--teal); box-shadow:0 1px 2px #15223812; }
+    .module:nth-child(1) { border-color:var(--coral); } .module:nth-child(3) { border-color:var(--gold); } .module:nth-child(5) { border-color:var(--blue); }
+    h2 { margin:0 0 9px; font-size:16px; line-height:1.35; } p { margin:0; color:var(--muted); font-size:14px; line-height:1.55; }
+    .takeaways { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin-top:18px; }
+    .takeaway { padding:15px 17px; background:#eaf3f8; border-left:4px solid var(--blue); font-size:14px; line-height:1.5; }
+    @media (max-width:900px) { main { padding:24px; } .flow,.evidence,.takeaways { grid-template-columns:1fr 1fr; } }
+    @media (max-width:560px) { .flow,.evidence,.takeaways { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>[Paper title]</h1>
+    <p class="thesis">[One-sentence central conclusion]</p>
+    <section class="flow" aria-label="Main causal flow">
+      <div class="flow-step"><span>Driver / problem</span><strong>[Input]</strong></div>
+      <div class="flow-step"><span>Key factor</span><strong>[Factor]</strong></div>
+      <div class="flow-step"><span>Mechanism</span><strong>[Mechanism]</strong></div>
+      <div class="flow-step"><span>Outcome</span><strong>[Outcome]</strong></div>
+    </section>
+    <section class="evidence" aria-label="Evidence modules">
+      <article class="module"><h2>1. Problem</h2><p>[Why the question matters]</p></article>
+      <article class="module"><h2>2. Discovery</h2><p>[Entry-point observation]</p></article>
+      <article class="module"><h2>3. Validation</h2><p>[Key functional evidence]</p></article>
+      <article class="module"><h2>4. Mechanism</h2><p>[Molecular or cellular chain]</p></article>
+      <article class="module"><h2>5. Model</h2><p>[Integrated interpretation]</p></article>
+    </section>
+    <section class="takeaways" aria-label="Take-home conclusions">
+      <div class="takeaway">[Conclusion one]</div><div class="takeaway">[Conclusion two]</div><div class="takeaway">[Conclusion three]</div>
+    </section>
+  </main>
+</body>
+</html>

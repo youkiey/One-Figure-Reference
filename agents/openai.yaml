@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Route Map"
+  short_description: "Turn paper PDFs into visual HTML and compact PNG route maps."
+  default_prompt: "Create a visual HTML route map and compact PNG from this paper PDF."
